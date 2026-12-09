@@ -20,8 +20,8 @@
   "author": "Fedor Shchudlo",
   "license": "Apache 2.0",
   "dependencies": {
-    "@slack/bolt": "^5.1.0",
-    "axios": "^1.21.1",
+    "@slack/bolt": "^5.2.0",
+    "axios": "^1.22.0",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
@@ -29,7 +29,7 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.11",
     "eslint": "^10.16.0",
-    "globals": "^17.14.0",
+    "globals": "^17.15.0",
     "jest": "^30.5.2",
     "tsx": "^4.23.15",
     "ts-jest": "^29.4.15",
