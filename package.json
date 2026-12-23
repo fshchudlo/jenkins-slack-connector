@@ -20,7 +20,7 @@
   "author": "Fedor Shchudlo",
   "license": "Apache 2.0",
   "dependencies": {
-    "@slack/bolt": "^5.2.0",
+    "@slack/bolt": "^5.2.1",
     "axios": "^1.22.0",
     "dotenv": "^18.0.10"
   },
@@ -34,6 +34,6 @@
     "tsx": "^4.23.16",
     "ts-jest": "^29.4.15",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.75.0"
+    "typescript-eslint": "^8.76.0"
   }
 }
