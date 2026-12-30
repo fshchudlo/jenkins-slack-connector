@@ -21,7 +21,7 @@
   "license": "Apache 2.0",
   "dependencies": {
     "@slack/bolt": "^5.2.1",
-    "axios": "^1.22.0",
+    "axios": "^1.23.0",
     "dotenv": "^18.0.10"
   },
   "devDependencies": {
@@ -29,11 +29,11 @@
     "@types/jest": "^30.0.0",
     "@types/node": "^26.6.12",
     "eslint": "^10.17.0",
-    "globals": "^17.15.0",
+    "globals": "^17.15.1",
     "jest": "^30.5.2",
     "tsx": "^4.23.16",
-    "ts-jest": "^29.4.15",
+    "ts-jest": "^29.4.16",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   }
 }
